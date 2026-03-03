@@ -11,7 +11,7 @@
 
 ?>
 <footer>
-
+    <p><small><?php echo get_bloginfo( 'name' ); ?></small></p>
 </footer>
 </div>
 

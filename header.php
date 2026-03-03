@@ -22,6 +22,17 @@
 </head>
 
 <body <?php body_class(); ?>>
+    <?php wp_body_open(); ?>
     <header>
-        <nav></nav>
+        <a href="<?php echo esc_url(get_home_url()); ?>"><?php the_custom_logo(); ?></a>
+        <nav>
+            <?php
+			wp_nav_menu(
+				array(
+					'theme_location' => 'main',
+					'menu_id'        => 'primary-menu',
+				)
+			);
+			?>
+        </nav>
     </header>
