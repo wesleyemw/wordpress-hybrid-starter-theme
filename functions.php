@@ -2,8 +2,6 @@
 function hybrid_theme_setup() {
 	/**
 	 * Add diverse common support
-	 *
-	 * 
 	 */
     add_theme_support( 'automatic-feed-links' );
     add_theme_support( 'title-tag' );
@@ -26,6 +24,22 @@ function hybrid_theme_setup() {
 }
 add_action( 'after_setup_theme', 'hybrid_theme_setup' );
 
+// register entry points
+function hybrid_theme_register() {
+    wp_register_style( 'maincss', get_template_directory_uri() . '/src/css/main.css');
+    wp_register_script( 'mainjs', get_template_directory_uri() . '/src/js/main.js','','1.0', true );
+}
+add_action( 'wp_enqueue_scripts', 'hybrid_theme_register' );
+
+// enqueue new entry points
+function hybrid_theme_enqueue() {
+    wp_enqueue_style('maincss');
+    wp_enqueue_script('mainjs');
+}
+add_action('wp_enqueue_scripts', 'hybrid_theme_enqueue');
+
+
+
 function register_custom_block_style()
 {
     register_block_style(
@@ -37,7 +51,6 @@ function register_custom_block_style()
     );
 }
 ;
-
 add_action('init', 'register_custom_block_style');
 
 
