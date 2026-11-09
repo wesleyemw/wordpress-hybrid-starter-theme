@@ -26,8 +26,8 @@ add_action( 'after_setup_theme', 'hybrid_theme_setup' );
 
 // register entry points
 function hybrid_theme_register() {
-    wp_register_style( 'maincss', get_template_directory_uri() . '/src/css/main.css');
-    wp_register_script( 'mainjs', get_template_directory_uri() . '/src/js/main.js','','1.0', true );
+    wp_register_style( 'maincss', get_template_directory_uri() . '/dist/css/main.css');
+    wp_register_script( 'mainjs', get_template_directory_uri() . '/dist/js/main.js','','1.0', true );
 }
 add_action( 'wp_enqueue_scripts', 'hybrid_theme_register' );
 
