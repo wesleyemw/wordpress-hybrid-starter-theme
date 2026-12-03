@@ -4,15 +4,17 @@
   "description": "This is a WIP. More info coming soon.",
   "main": "index.js",
   "scripts": {
-    "test": "echo \"Error: no test specified\" && exit 1"
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "bundle": "node esbuild.config.js"
   },
   "keywords": [],
   "author": "",
   "license": "ISC",
   "type": "module",
-  "dependencies": {
+  "devDependencies": {
     "autoprefixer": "^10.6.2",
     "esbuild": "^0.28.2",
+    "esbuild-copy-static-files": "^0.1.0",
     "esbuild-sass-plugin": "^3.7.0",
     "postcss": "^8.5.32",
     "postcss-preset-env": "^11.6.2"
