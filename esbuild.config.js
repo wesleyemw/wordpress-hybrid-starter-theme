@@ -1,9 +1,9 @@
+import autoprefixer from "autoprefixer";
 import esbuild from "esbuild";
+import copyStaticFiles from "esbuild-copy-static-files";
 import { sassPlugin } from "esbuild-sass-plugin";
 import postcss from "postcss";
-import autoprefixer from "autoprefixer";
 import postcssPresetEnv from "postcss-preset-env";
-import copyStaticFiles from "esbuild-copy-static-files";
 
 await esbuild
   .build({

@@ -1,3 +1,3 @@
 export function logMe(message) {
-	return console.log(message)
+	return console.log(message);
 }

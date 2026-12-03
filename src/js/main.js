@@ -1,3 +1,3 @@
-import { logMe } from './utils/index.js';
+import { logMe } from "./utils/index.js";
 
-logMe('Hello World!');
+logMe("Hello World!");
